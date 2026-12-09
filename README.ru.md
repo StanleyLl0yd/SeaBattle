@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://stanleyll0yd.github.io/SeaBattle/"><strong>▶ ИГРАТЬ В БРАУЗЕРЕ</strong></a> &nbsp;·&nbsp; <a href="https://github.com/StanleyLl0yd/SeaBattle/actions/workflows/ci.yml">Статус CI</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">История изменений</a>
+  <a href="https://stanleyll0yd.github.io/SeaBattle/"><strong>▶ ИГРАТЬ В БРАУЗЕРЕ</strong></a> &nbsp;·&nbsp; <a href="https://github.com/StanleyLl0yd/SeaBattle/actions/workflows/ci.yml">Статус CI</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">История изменений</a> &nbsp;·&nbsp; <a href="https://stanleyll0yd.github.io/ru/apps/sea-battle/">Официальная страница игры</a>
 </p>
 
 ---
