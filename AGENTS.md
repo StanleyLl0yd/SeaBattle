@@ -545,3 +545,17 @@ The final goal is a codebase containing only the complexity required to implemen
 - When the owner says "continue", proceed from the current branch/PR, CI findings, roadmap and outstanding tasks; do not redo completed work without a technical reason.
 - Report which files changed, what checks actually ran, their exact outcomes, remaining risks, blockers and follow-up steps. Never claim a GitHub Pages deploy, browser test, audit or merge succeeded without verifying it.
 - For a full audit/review/refactor, deliver the entire required scope; if blocked, identify precisely what was checked, what remains unchecked, and whether repository-wide final verification is still required.
+
+### CI/CD Continuity Policy
+
+- Pending, queued, or running GitHub Actions workflows are temporary execution states, not terminal development blockers.
+- Never terminate an otherwise productive development session solely because CI is running.
+- Continue independent high-value implementation, testing, review, or remediation while awaiting CI results.
+- Enable protected auto-merge for eligible, reviewed, and authorized pull requests.
+- Use event-driven workflows for deterministic downstream integration and release steps where appropriate.
+- When no independent work remains, use bounded, resource-efficient waiting where supported by the execution environment.
+- Resume from existing workflow results without restarting completed work.
+- Do not repeatedly poll unchanged workflow states or unnecessarily restart workflows.
+- Preserve all required checks, independent approvals, repository protections, security boundaries, full repository-wide audits, and release acceptance criteria.
+- If execution limits prevent further waiting, persist exact workflow IDs, commit SHAs, PR numbers, pending checks, and the next executable action in the canonical checkpoint.
+- Distinguish temporary CI dependencies from genuine external blockers requiring owner intervention.
